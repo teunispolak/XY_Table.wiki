@@ -14,8 +14,8 @@ First of all, Graeme Gill defines some typical chart reading terms:
 
 
 241 read_strips(). Surprise: reads all the strips    
-... initializes the instrument  
-720 if check_mode ok, then mode = inst_mode_ref_xy, rmode = 2  (line 720)  
+... initialize the instrument  
+720 if check_mode ok, then mode = inst_mode_ref_xy, rmode = 2   
 
 823 if rmode == 2; read each sheet for xy mode  
 851 for each sheet  
