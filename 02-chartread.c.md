@@ -17,7 +17,7 @@ First of all, Graeme Gill defines some typical chart reading terms:
 875 nloc = 3 (unless one strip or one patch)  
 894 getting ready for first or next sheets  
 917 hold paper, xy_sheet_hold()? Probably flatten paper onto the bed    
-939 Allow user location of points if xy_locate_start() == ok, then proceed    
+939 Allow user location of points; if xy_locate_start() == ok, then proceed    
 958 For each location point xy_get_location(), "locate patch (coordinates) with the sight"   
 1015 convert point locations to navigation values  
 1064 read the sheet patches, read_xy()  
