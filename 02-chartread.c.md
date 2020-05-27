@@ -14,14 +14,24 @@ First of all, Graeme Gill defines some typical chart reading terms:
 
 
 241 read_strips(). Surprise: reads all the strips    
-... initialize the instrument  
+332 initialize the instrument  
 720 if check_mode ok, then mode = inst_mode_ref_xy, rmode = 2   
 
 823 if rmode == 2; read each sheet for xy mode  
 851 for each sheet  
 875 nloc = 3 (unless one strip or one patch)  
 894 getting ready for first or next sheets  
-915 holdrel? what is hold table?  
-939 Allow user location of points xy_locate_start()  
-958 For each location point xy_get_location() 
+917 hold paper, xy_sheet_hold()? Probably flatten paper onto the bed 
+939 Allow user location of points if xy_locate_start() == ok, then proceed    
+958 For each location point xy_get_location(), locate patch (coordinates) with the sight   
+1015 convert point locations to navigation values  
+1064 read the sheet patches, read_xy()  
+1104 release table and reset head, xy_clear  
+1126 continue to next sheet  
+
+2182 main  
+2254 process arguments  
+2512 setup output file (.ti3), write out all  
+
+
 
