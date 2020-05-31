@@ -10,7 +10,7 @@ Main functions for the xy table
 - measure the coordinates of the second patch
 - measure the coordinates of the last patch
 - calculate the size of the x and y steps 
-- move to the calibration position 
+- move the head to the calibration position 
 - move the head to the first patch
 - set the speed
 - set the height
