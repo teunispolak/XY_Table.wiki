@@ -4,7 +4,7 @@ Argyll supports three xy scanners: Spectrolino, Spectroscan and ...  The i1io sc
 
 The file src/spectro/chartread.c contains the high level functions for scanning a profile test chart. It has separate sections for reading a single patch, for scanning charts strip by strip and for scanning multiple sheets with a xy scanning table. In the case of a xy scanner like the Spectrolino, Argyll controls both the read-actions of the scanner and the movements of the head on the xy table. 
 
-But what if we want Argyll to control the read actions of an i1Pro which is mounted on a xy table which Argyll does not support? How are we then going to control the head movements? There are two options:
+But what if we want Argyll to control the read actions of an i1Pro mounted on a xy table which Argyll does not support? How are we then going to control the head movements? There are two options:
 1. Modify the existing Argyll i1Pro drivers to also control the xy table, similar to how Argyll controls the Spectrolino   
 2. Use the Argyll i1Pro drivers as is and program the xy table autonomously - independent from Argyll
 
